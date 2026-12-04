@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HerRights AI Assistant</title><link rel="stylesheet" href="css/style.css"></head>
+<body><a class="skip-link" href="#main">Skip to content</a><div id="site-header"></div>
+<main id="main"><section class="page-hero"><div class="container"><span class="eyebrow">Knowledge-based prototype</span><h1 data-i18n="chat.title">HerRights AI Assistant</h1><p data-i18n="chat.intro">Ask a general workplace-rights question. This prototype uses a local knowledge base and is not a live generative AI service.</p></div></section>
+<section class="section"><div class="container"><div class="chat-layout">
+<aside class="chat-sidebar"><h3 data-i18n="chat.suggestions">Suggested questions</h3><div id="suggestions"></div></aside>
+<div class="chat-window">
+<div class="chat-header"><div><strong>HerRights AI</strong><span class="prototype-badge" data-i18n="chat.prototype">Knowledge-based prototype</span></div><button id="clear-chat" class="clear-chat" type="button" data-i18n="chat.clear">Clear conversation</button></div>
+<div id="chat-messages" class="chat-messages" aria-live="polite"></div>
+<div id="typing" class="typing" aria-label="Preparing a response"><i></i><i></i><i></i></div>
+<form id="chat-form" class="chat-form"><label class="skip-link" for="chat-input">Your question</label><input id="chat-input" class="chat-input" autocomplete="off" placeholder="Ask about your workplace rights..."><button class="btn btn-primary" type="submit" data-i18n="chat.send">Send</button></form>
+</div></div></div></section></main><div id="site-footer"></div>
+<script src="js/language.js"></script><script src="js/main.js"></script><script src="js/chatbot.js"></script></body></html>

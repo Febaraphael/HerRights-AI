@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Complaint Guidance – HerRights</title><link rel="stylesheet" href="css/style.css"></head>
+<body><a class="skip-link" href="#main">Skip to content</a><div id="site-header"></div>
+<main id="main"><section class="page-hero"><div class="container"><span class="eyebrow">Private browser tools</span><h1 data-i18n="complaint.title">Complaint Guidance</h1><p data-i18n="complaint.intro">Use this tool to identify general next steps and prepare a sample letter. It does not submit a complaint or make a legal determination.</p></div></section>
+<section class="section"><div class="container">
+<div id="wizard" class="wizard">
+  <div class="progress-track"><div id="progress" class="progress-bar"></div></div>
+  <div id="wizard-content"></div>
+  <div class="wizard-actions"><button id="wizard-back" class="btn btn-secondary" type="button" data-i18n="common.back">Back</button><button id="wizard-restart" class="btn" type="button" data-i18n="common.restart">Restart</button><button id="wizard-next" class="btn btn-primary" type="button" data-i18n="common.next">Next</button></div>
+</div>
+<div class="card" style="max-width:850px;margin:24px auto 0">
+  <h2 data-i18n="letter.title">Complaint Letter Generator</h2>
+  <p data-i18n="letter.intro">Create a sample letter locally in your browser. This is not legal advice and may require professional review.</p>
+  <div class="form-grid">
+    <div class="field"><label data-i18n="letter.type">Letter type</label><select id="letter-type"><option value="harassment">Workplace sexual harassment complaint</option><option value="pay">Wage discrimination grievance</option><option value="maternity">Maternity benefit request</option><option value="general">General workplace grievance</option></select></div>
+    <div class="field"><label data-i18n="letter.name">Your name (optional)</label><input id="letter-name" placeholder="Optional"></div>
+    <div class="field"><label data-i18n="letter.recipient">Recipient / organisation (optional)</label><input id="letter-recipient" placeholder="Optional"></div>
+    <div class="field"><label data-i18n="letter.date">Date (optional)</label><input id="letter-date" type="date"></div>
+    <div class="field full"><label data-i18n="letter.details">Brief, non-sensitive details</label><textarea id="letter-details" placeholder="Describe the general issue, date range and documents you hold. Avoid identities and confidential information." ></textarea></div>
+  </div>
+  <div class="letter-actions"><button id="generate-letter" class="btn btn-primary" type="button" data-i18n="letter.generate">Generate letter</button><button id="edit-letter" class="btn btn-secondary" type="button" data-i18n="letter.edit">Edit letter</button><button id="copy-letter" class="btn btn-secondary" type="button" data-i18n="letter.copy">Copy</button><button id="download-letter" class="btn btn-secondary" type="button" data-i18n="letter.download">Download</button><button id="print-letter" class="btn btn-secondary" type="button" data-i18n="letter.print">Print</button><button id="clear-letter" class="btn" type="button" data-i18n="letter.clear">Clear</button></div>
+  <div class="field full" style="margin-top:16px"><label data-i18n="letter.output">Generated letter</label><textarea id="letter-output" class="letter-output" readonly></textarea></div>
+</div>
+</div></section></main><div id="site-footer"></div>
+<script src="js/language.js"></script><script src="js/main.js"></script><script src="js/complaint.js"></script></body></html>

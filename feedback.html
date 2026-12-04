@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Feedback – HerRights</title><link rel="stylesheet" href="css/style.css"></head>
+<body><a class="skip-link" href="#main">Skip to content</a><div id="site-header"></div>
+<main id="main"><section class="page-hero"><div class="container"><span class="eyebrow">Improve the prototype</span><h1 data-i18n="feedback.title">Feedback and Awareness</h1><p data-i18n="feedback.intro">Share non-sensitive feedback and optionally take a short awareness quiz. Responses are stored only in this browser.</p></div></section>
+<section class="section"><div class="container">
+<div class="form-grid">
+<form id="feedback-form" class="card"><h2 data-i18n="feedback.form.title">Your feedback</h2>
+<div class="field full"><label data-i18n="feedback.rating">Overall rating</label><div class="rating" aria-label="Overall rating"><input id="star5" name="rating" type="radio" value="5"><label for="star5">★</label><input id="star4" name="rating" type="radio" value="4"><label for="star4">★</label><input id="star3" name="rating" type="radio" value="3"><label for="star3">★</label><input id="star2" name="rating" type="radio" value="2"><label for="star2">★</label><input id="star1" name="rating" type="radio" value="1"><label for="star1">★</label></div></div>
+<div class="field"><label data-i18n="feedback.ease">Ease of use</label><select name="ease"><option value="">Select</option><option>Very easy</option><option>Easy</option><option>Neutral</option><option>Hard</option></select></div>
+<div class="field"><label data-i18n="feedback.clarity">Clarity of information</label><select name="clarity"><option value="">Select</option><option>Very clear</option><option>Clear</option><option>Neutral</option><option>Unclear</option></select></div>
+<div class="field"><label data-i18n="feedback.chatbot">Usefulness of chatbot</label><select name="chatbot"><option value="">Select</option><option>Very useful</option><option>Useful</option><option>Neutral</option><option>Not useful</option></select></div>
+<div class="field"><label data-i18n="feedback.language">Language accessibility</label><select name="languageAccess"><option value="">Select</option><option>Excellent</option><option>Good</option><option>Neutral</option><option>Needs improvement</option></select></div>
+<div class="field full"><label data-i18n="feedback.suggestions">Suggestions</label><textarea name="suggestions" placeholder="Please do not enter personal or case details."></textarea></div>
+<button class="btn btn-primary" type="submit" data-i18n="feedback.submit">Submit locally</button><p id="feedback-status" role="status"></p></form>
+<div class="card"><h2 data-i18n="feedback.quiz.title">Optional awareness quiz</h2><form id="quiz-form">
+<p>1. A complaint avenue for eligible workplace harassment may include an organisation's Internal Committee.</p><div class="scale"><label><input type="radio" name="q1" value="true">True</label><label><input type="radio" name="q1" value="false">False</label></div>
+<p>2. Equal pay may apply to the same work or work of a similar nature.</p><div class="scale"><label><input type="radio" name="q2" value="true">True</label><label><input type="radio" name="q2" value="false">False</label></div>
+<p>3. Before maternity benefits are denied, you should request a reason in writing.</p><div class="scale"><label><input type="radio" name="q3" value="true">True</label><label><input type="radio" name="q3" value="false">False</label></div>
+<button class="btn btn-teal" type="submit" data-i18n="feedback.quiz.submit">Check result</button><p id="quiz-result" role="status"></p></form></div>
+</div>
+<section class="section" style="padding-bottom:0"><div class="section-title"><h2 data-i18n="feedback.dashboard.title">Local prototype dashboard</h2><p data-i18n="feedback.dashboard.note">This dashboard shows data recorded only in this browser. It is not centralised multi-user analytics.</p></div><div id="dashboard" class="dashboard-grid"></div></section>
+</div></section></main><div id="site-footer"></div>
+<script src="js/language.js"></script><script src="js/main.js"></script><script src="js/feedback.js"></script></body></html>
